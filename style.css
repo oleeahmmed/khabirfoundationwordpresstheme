@@ -1,0 +1,62 @@
+/*
+Theme Name: OleeHTMLWordPress
+Theme URI: https://example.com/oleehtmlwordpress
+Author: Your Name
+Author URI: https://example.com
+Description: A professional WordPress theme built from scratch.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: oleehtmlwordpress
+Tags: responsive, custom-background, custom-header
+*/
+
+header.header-1 .logo a img, header.header-3 .logo a img {
+    height: 120px !important;
+}
+
+.bbb {
+    background-image: url("https://khabirfoundation.org/wp-content/uploads/2024/10/457736722_507897305217699_312660013735414924_n-370x200.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 200px; /* Adjust the height as per your design */
+    width: 100%;  /* Ensures full width */
+}
+/* Make the logo responsive */
+.responsive-logo {
+    width: auto; /* Maintain original width */
+    height: auto; /* Maintain aspect ratio */
+    max-width: 100%; /* Ensure it doesn't exceed the container width */
+    object-fit: contain; /* Ensure the logo fits inside the container without being distorted */
+}
+
+/* For larger screens (desktops) */
+@media (min-width: 1200px) {
+    .responsive-logo {
+        max-height: 80px; /* Adjust max height for larger screens */
+    }
+}
+
+/* For medium screens (tablets) */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .responsive-logo {
+        max-height: 70px; /* Adjust max height for tablets */
+    }
+}
+
+/* For smaller screens (mobiles) */
+@media (max-width: 767px) {
+    .responsive-logo {
+        max-height: 60px; /* Adjust max height for smaller screens */
+    }
+}
+
+/* Additional rule for Apple MacBooks or similar screens */
+@media (min-device-width: 1280px) and (max-device-width: 1440px) and (orientation: landscape) {
+    .responsive-logo {
+        max-height: 75px; /* Specific height adjustment for MacBook screens */
+    }
+}
+
+
